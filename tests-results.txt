@@ -1,0 +1,37 @@
+
+build.sh [01;38;2;255;000;000mtest[0m
+
+Testing [01;38;2;255;000;000m./nolibc.c[0m ...
++ tcc -I/home/lucas/.local/src/000mine/newlines/cbase -Dconst= -DNOLIBC=1 -D_GNU_SOURCE -DDEBUGGING=1 -fpermissive -Wno-unused-variable -DTESTING_nolibc=1 -DTESTING=1 -lm -fpermissive -nostdlib -static -fno-stack-protector -fno-builtin -g2 -O3 -Wall -Wextra -o /tmp/nolibc_test ./nolibc.c
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:64: warning: MAP_HUGE_SHIFT redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:65: warning: MAP_HUGE_MASK redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:67: warning: MAP_HUGE_16KB redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:68: warning: MAP_HUGE_64KB redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:69: warning: MAP_HUGE_512KB redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:70: warning: MAP_HUGE_1MB redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:71: warning: MAP_HUGE_2MB redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:72: warning: MAP_HUGE_8MB redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:73: warning: MAP_HUGE_16MB redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:74: warning: MAP_HUGE_32MB redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:75: warning: MAP_HUGE_256MB redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:76: warning: MAP_HUGE_512MB redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:77: warning: MAP_HUGE_1GB redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:78: warning: MAP_HUGE_2GB redefined
+In file included from ./nolibc.c:8:
+/usr/include/bits/mman-linux.h:79: warning: MAP_HUGE_16GB redefined
+tcc: error: undefined symbol 'memset'
++ exit 1
