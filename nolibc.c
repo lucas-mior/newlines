@@ -41,7 +41,7 @@ __asm__(".global _start\n"
         "   syscall\n"              // exit(%eax)
 );
 
-static long syscall0(long n);
+static long syscall0(long);
 static long syscall1(long n, long a1);
 static long syscall2(long n, long a1, long a2);
 static long syscall3(long n, long a1, long a2, long a3);
