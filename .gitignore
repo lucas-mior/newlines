@@ -14,3 +14,4 @@ cbase/csanecheck
 *.cache*
 *.bin
 .cache
+cbase/cdepends
