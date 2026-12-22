@@ -38,6 +38,7 @@ main(int argc, char **argv) {
     if (UNLIKELY(n <= 0)) {
         return 1;
     }
+
     if (UNLIKELY(n > (int)(SIZEOF(newlines) - 1))) {
         n = (int)(SIZEOF(newlines) - 1);
     }
